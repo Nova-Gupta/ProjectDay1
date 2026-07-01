@@ -1,0 +1,36 @@
+# Maven
+**/target/
+
+# Eclipse / STS
+**/.settings/
+**/.classpath
+**/.project
+
+# IntelliJ IDEA
+**/.idea/
+**/*.iml
+
+# VS Code
+**/.vscode/
+
+# Maven Wrapper JAR
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+**/HELP.md
+
+# Logs
+**/*.log
+
+# Eclipse cache
+**/.apt_generated/
+**/.factorypath
+**/.springBeans
+**/.sts4-cache
+
+# Build
+**/build/
+
+# OS Files
+.DS_Store
+Thumbs.db
